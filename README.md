@@ -1,7 +1,7 @@
 <!-- ═══════════════════════ MIDNIGHT BRONZE PROFILE HEADER ═══════════════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:171411,35:493629,70:A8794F,100:E6D1B3&height=230&section=header&text=ASIF%20MOHAMED&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=MECHANICAL%20ENGINEERING%20%7C%20CODE%20%7C%20DESIGN&descAlignY=58&descSize=16&animation=twinkling" width="100%" alt="Animated midnight bronze profile banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:171411,35:493629,70:A8794F,100:E6D1B3&height=230&section=header&text=MOHAMMED%20ASIF&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=MECHANICAL%20ENGINEERING%20%7C%20CODE%20%7C%20DESIGN&descAlignY=58&descSize=16&animation=twinkling" width="100%" alt="Animated midnight bronze profile banner"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=D8B98C&center=true&vCenter=true&width=700&lines=Mechanical+Engineering+Student;Learning+to+Design+%26+Build+Amazing+Things;Exploring+CAD%2C+3D+Modelling+%26+Programming;Curious+Mind.+Creative+Builder.+Future+Engineer." alt="Animated typing introduction"/>
