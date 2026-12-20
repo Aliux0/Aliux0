@@ -1,4 +1,4 @@
-<!-- ═══════════════════════ NEON PURPLE PROFILE HEADER ═══════════════════════ -->
+<!-- ═══════════════════════ MIDNIGHT BRONZE PROFILE HEADER ═══════════════════════ -->
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:171411,35:493629,70:A8794F,100:E6D1B3&height=230&section=header&text=ASIF%20MOHAMED&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=MECHANICAL%20ENGINEERING%20%7C%20CODE%20%7C%20DESIGN&descAlignY=58&descSize=16&animation=twinkling" width="100%" alt="Animated midnight bronze profile banner"/>
@@ -79,7 +79,7 @@ Hey! I'm **Asif Mohamed**, a Mechanical Engineering student who enjoys exploring
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Aliux0&bg_color=171411&title_color=E6D1B3&text_color=E7DED2&icon_color=C49A6C&border_color=3A3027&hide_border=true" alt="GitHub contribution streak"/>
+  <img src="https://streak-stats.demolab.com?user=Aliux0&background=171411&ring=C49A6C&fire=D8B98C&currStreakLabel=E6D1B3&sideLabels=E7DED2&dates=9B8F80&currStreakNum=F5EFE6&sideNums=E7DED2&stroke=3A3027&hide_border=true" alt="GitHub contribution streak"/>
 </div>
 
 ## 🎯 My Learning Roadmap
